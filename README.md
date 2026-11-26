@@ -3,20 +3,20 @@
 How often do students rebuild the same small tool from scratch, and is it growing faster than GitHub itself? This repository counts it from GitHub's own search API, against a GitHub-wide baseline, and re-runs monthly.
 
 <!-- index:start -->
-**Latest run: 2026-10-26.** From 2024 to 2025, new public repositories on GitHub grew 1.4×. New syllabus-to-calendar repositories grew 14× (3 → 43), about **11× faster than GitHub itself**. In 2026 so far, a new "student attendance tracker" repository appears roughly **every 84 minutes**.
+**Latest run: 2026-11-26.** From 2024 to 2025, new public repositories on GitHub grew 1.3×. New syllabus-to-calendar repositories grew 14× (3 → 43), about **11× faster than GitHub itself**. In 2026 so far, a new "student attendance tracker" repository appears roughly **every 81 minutes**.
 
-| Tool | Repositories (all time) | New in 2024 → 2025 | Growth | vs GitHub's 1.4× |
+| Tool | Repositories (all time) | New in 2024 → 2025 | Growth | vs GitHub's 1.3× |
 |---|---:|---:|---:|---:|
-| *All of GitHub (baseline)* | | 43,114,373 → 58,252,889 | 1.4× | 1× |
-| Syllabus to calendar | 138 | 3 → 43 | 14× | 11× |
-| University schedule planner | 157 | 11 → 27 | 2.5× | 1.8× |
-| Citation generator | 631 | 66 → 144 | 2.2× | 1.6× |
-| “For my university” (in the description) | 3,517 | 504 → 652 | 1.3× | 1.0× |
-| Flashcard generator | 3,839 | 204 → 635 | 3.1× | 2.3× |
-| GPA calculator | 7,816 | 936 → 1,669 | 1.8× | 1.3× |
-| Student attendance tracker | 2,934 | 748 → 2,643 | 3.5× | 2.6× |
+| *All of GitHub (baseline)* | | 42,957,471 → 57,901,700 | 1.3× | 1× |
+| Syllabus to calendar | 150 | 3 → 43 | 14× | 11× |
+| University schedule planner | 176 | 11 → 28 | 2.5× | 1.9× |
+| Citation generator | 653 | 64 → 143 | 2.2× | 1.7× |
+| “For my university” (in the description) | 3,557 | 505 → 646 | 1.3× | 0.9× |
+| Flashcard generator | 3,912 | 204 → 632 | 3.1× | 2.3× |
+| GPA calculator | 7,965 | 940 → 1,663 | 1.8× | 1.3× |
+| Student attendance tracker | 10,106 | 750 → 2,639 | 3.5× | 2.6× |
 
-Small numbers, big multiples: syllabus-to-calendar went from 3 to 43, so read its multiple as a direction, not a precise rate. On stars: 98.6% of syllabus-to-calendar repos have 3 stars or fewer, but so do 99.1% of all repos GitHub created in 2025. Stars don't set these apart.
+Small numbers, big multiples: syllabus-to-calendar went from 3 to 43, so read its multiple as a direction, not a precise rate. On stars: 98.7% of syllabus-to-calendar repos have 3 stars or fewer, but so do 99.0% of all repos GitHub created in 2025. Stars don't set these apart.
 <!-- index:end -->
 
 The write-up, with the year-by-year chart, is at **https://educagents.ai/rebuild-index**.

@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-10-26",
+  "retrieved": "2026-11-26",
   "source": "https://api.github.com/search/repositories",
   "notes": [
     "Forks are excluded (GitHub search default).",
@@ -20,26 +20,26 @@
   ],
   "baseline": {
     "byYear": {
-      "2019": 15600218,
-      "2020": 21233420,
-      "2021": 27704305,
-      "2022": 33475754,
-      "2023": 38062681,
-      "2024": 43114373,
-      "2025": 58252889,
-      "2026": 81608074
+      "2019": 15562177,
+      "2020": 21174034,
+      "2021": 27634086,
+      "2022": 33386097,
+      "2023": 37944323,
+      "2024": 42957471,
+      "2025": 57901700,
+      "2026": 89481087
     },
     "threeStarsOrFewerShareYear": 2025,
-    "threeStarsOrFewer": 57705026
+    "threeStarsOrFewer": 57349064
   },
   "categories": [
     {
       "id": "syllabus-to-calendar",
       "label": "Syllabus to calendar",
       "query": "syllabus parser OR syllabus to calendar in:name,description",
-      "total": 138,
+      "total": 150,
       "approximate": false,
-      "threeStarsOrFewer": 136,
+      "threeStarsOrFewer": 148,
       "byYear": {
         "2019": 5,
         "2020": 4,
@@ -48,16 +48,16 @@
         "2023": 2,
         "2024": 3,
         "2025": 43,
-        "2026": 68
+        "2026": 80
       }
     },
     {
       "id": "university-schedule-planner",
       "label": "University schedule planner",
       "query": "university schedule planner in:name,description",
-      "total": 157,
+      "total": 176,
       "approximate": false,
-      "threeStarsOrFewer": 152,
+      "threeStarsOrFewer": 170,
       "byYear": {
         "2019": 6,
         "2020": 2,
@@ -65,98 +65,98 @@
         "2022": 5,
         "2023": 9,
         "2024": 11,
-        "2025": 27,
-        "2026": 76
+        "2025": 28,
+        "2026": 94
       }
     },
     {
       "id": "citation-generator",
       "label": "Citation generator",
       "query": "citation generator in:name,description",
-      "total": 631,
+      "total": 653,
       "approximate": false,
-      "threeStarsOrFewer": 609,
+      "threeStarsOrFewer": 631,
       "byYear": {
         "2019": 21,
         "2020": 30,
         "2021": 30,
         "2022": 35,
-        "2023": 39,
-        "2024": 66,
-        "2025": 144,
-        "2026": 221
+        "2023": 37,
+        "2024": 64,
+        "2025": 143,
+        "2026": 248
       }
     },
     {
       "id": "for-my-university",
       "label": "“For my university” (in the description)",
       "query": "\"for my university\" in:description",
-      "total": 3517,
+      "total": 3557,
       "approximate": false,
-      "threeStarsOrFewer": 3473,
+      "threeStarsOrFewer": 3513,
       "byYear": {
-        "2019": 147,
+        "2019": 148,
         "2020": 236,
         "2021": 299,
-        "2022": 303,
-        "2023": 453,
-        "2024": 504,
-        "2025": 652,
-        "2026": 532
+        "2022": 301,
+        "2023": 455,
+        "2024": 505,
+        "2025": 646,
+        "2026": 578
       }
     },
     {
       "id": "flashcard-generator",
       "label": "Flashcard generator",
       "query": "flashcard generator in:name,description",
-      "total": 3839,
+      "total": 3912,
       "approximate": false,
-      "threeStarsOrFewer": 3803,
+      "threeStarsOrFewer": 3874,
       "byYear": {
         "2019": 15,
         "2020": 19,
-        "2021": 21,
+        "2021": 20,
         "2022": 30,
         "2023": 165,
         "2024": 204,
-        "2025": 635,
-        "2026": 914
+        "2025": 632,
+        "2026": 996
       }
     },
     {
       "id": "gpa-calculator",
       "label": "GPA calculator",
       "query": "\"GPA calculator\" in:name,description",
-      "total": 7816,
+      "total": 7965,
       "approximate": false,
-      "threeStarsOrFewer": 7689,
+      "threeStarsOrFewer": 7837,
       "byYear": {
-        "2019": 272,
+        "2019": 271,
         "2020": 392,
-        "2021": 517,
-        "2022": 577,
-        "2023": 910,
-        "2024": 936,
-        "2025": 1669,
-        "2026": 1813
+        "2021": 516,
+        "2022": 575,
+        "2023": 903,
+        "2024": 940,
+        "2025": 1663,
+        "2026": 1978
       }
     },
     {
       "id": "attendance-tracker",
       "label": "Student attendance tracker",
       "query": "attendance tracker student in:name,description",
-      "total": 2934,
-      "approximate": true,
-      "threeStarsOrFewer": 9241,
+      "total": 10106,
+      "approximate": false,
+      "threeStarsOrFewer": 9971,
       "byYear": {
         "2019": 73,
         "2020": 98,
-        "2021": 81,
+        "2021": 82,
         "2022": 114,
-        "2023": 354,
-        "2024": 748,
-        "2025": 2643,
-        "2026": 5096
+        "2023": 357,
+        "2024": 750,
+        "2025": 2639,
+        "2026": 5828
       }
     }
   ]
